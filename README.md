@@ -1,5 +1,5 @@
 # inventory-tools
-
+![CI](https://github.com/bainesavala/inventory-tools/actions/workflows/ci.yml/badge.svg)
 Small Node helpers for tracking stock levels.
 
 ## Requirements
