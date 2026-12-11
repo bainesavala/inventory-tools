@@ -22,3 +22,8 @@ test('lowStock lists items at or below the default threshold', () => {
 test('lowStock respects a custom threshold', () => {
   assert.deepStrictEqual(lowStock(items, 10), ['pen', 'book']);
 });
+
+
+test('lowStock returns an empty list when nothing is low', () => {
+  assert.deepStrictEqual(lowStock(items, 1), []);
+});
